@@ -10,7 +10,7 @@ export default function Index() {
       </h1>
 
       <span className="text-[clamp(3.5rem,10vw,7rem)] font-black tracking-[0.04em] text-[#0f172a] animate-fade-in-up [animation-delay:120ms] leading-none select-none">
-        VERSAO A
+        VERSAO B
       </span>
 
       <button
